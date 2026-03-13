@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Messenger from '../components/Messenger';
+---
+
+<Layout title="Scamm - Messenger">
+    <div class="py-10">
+        <h1 class="text-4xl font-bold text-center text-white mb-2">SCAMM Messenger</h1>
+        <p class="text-center text-gray-300 mb-8">Welcome to the scamm messenger application.</p>
+        
+        <Messenger client:load />
+    </div>
+</Layout>
